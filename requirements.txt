@@ -1,8 +1,7 @@
-streamlit==1.35.0
-pandas==2.2.2
-numpy==1.26.4
-scikit-learn==1.5.0
-tensorflow==2.16.1
-matplotlib==3.9.0
-seaborn==1.0.0
-plotly==5.22.0
+streamlit
+numpy
+pandas
+scikit-learn
+matplotlib
+plotly
+tensorflow-cpu
